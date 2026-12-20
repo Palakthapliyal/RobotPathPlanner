@@ -1,0 +1,24 @@
+# build output
+build/
+out/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+*.so
+
+# editor / OS
+.vscode/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+
+# runtime files
+saved_map.txt
+rpp_test_map.tmp
+
+# proprietary fonts must not be committed (use an open-licensed font as assets/font.ttf)
+assets/arial.ttf
